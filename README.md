@@ -54,42 +54,6 @@ I enjoy exploring datasets, identifying hidden patterns, analyzing business perf
 
 ---
 
-## 📂 Featured Projects
-
-### 🏠 Global Airbnb Performance Dashboard
-An interactive Power BI dashboard analyzing global Airbnb performance across 10 major cities.
-
-- Analyzed 279K+ listings and 182K+ hosts.
-- Explored 5.37M+ customer reviews.
-- Analyzed listing trends, market share, and customer ratings.
-- Developed interactive visualizations using DAX and Power Query.
-
-### 🛒 E-Commerce Sales Analysis Dashboard
-An interactive Power BI dashboard for analyzing business performance.
-
-- Sales and profitability analysis.
-- Customer and product category analysis.
-- Revenue and business KPI monitoring.
-- Interactive reports and visualizations.
-
-### 🛍️ Blinkit Grocery Sales Dashboard
-A Power BI project analyzing grocery sales and outlet performance.
-
-- Analyzed $1.20M in total sales.
-- Evaluated product and outlet performance.
-- Developed DAX measures and interactive KPIs.
-- Identified sales trends and business insights.
-
-### 🔄 Microsoft Fabric Data Pipeline
-Developed end-to-end data pipelines using Microsoft Fabric.
-
-- Data ingestion and transformation.
-- Data cleaning and processing.
-- SQL-based data management.
-- Structured data preparation for analytics.
-
----
-
 ## 🛠️ Tech Stack
 
 ### Programming & Query Languages
